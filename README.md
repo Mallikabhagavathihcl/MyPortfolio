@@ -1,5 +1,5 @@
 # MyPortfolio
-Created my portfolio
+
 # Mallikabhagavathi K | Portfolio
 
 Personal portfolio website for **Mallikabhagavathi K**, Senior QA Automation Engineer with 13+ years of experience in banking, finance, retail and airline domains.
